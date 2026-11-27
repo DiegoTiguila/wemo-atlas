@@ -31,3 +31,18 @@ Ingresos, proyección e indicadores unitarios se mantienen pendientes. El filtro
 ## Animación
 
 `Shell` centraliza las transiciones de rutas, entradas, ScrollTrigger y hover con GSAP. Respeta `prefers-reduced-motion`, limpia animaciones al cambiar de ruta y conserva navegación con teclado y enlaces con modificadores. Las transiciones entre secciones usan anclas; cada capítulo cuenta además con una página independiente.
+
+
+## Actualización del reporte · 27/11/2026
+
+La portada usa `data/report.json` y `data/questions.json`, transcritos y conciliados con los dos PDF proporcionados. El reporte más reciente reemplaza la inversión y los agregados del Excel inicial. `workbook.json` conserva aquel presupuesto como referencia de origen; no alimenta los resultados actuales.
+
+La portada muestra exactamente tres gráficas principales: ingresos por línea, márgenes por línea y la Curva J original renderizada del PDF. Los datos mensuales de la curva no se digitalizan ni se interpolan. Los hitos de los meses 2, 18 y 20 se muestran como aproximados y pendientes de validación, tal como indica el documento de respuestas. Los ingresos anuales se suman por servicio y se concilian con el estado de resultados. La utilidad neta acumulada exacta es 1,793,131.27 MXN; la transcripción de preguntas conserva la expresión original «aproximadamente 1.7 millones».
+
+Las 18 preguntas conservan las respuestas del último PDF, incluidas las tablas y los pendientes de confirmación. No se publican el transcript ni los PDF completos. Las fuentes se identifican dentro de cada bloque.
+
+Criterios de la profesora aplicados: qué vendemos, a quién y cómo se produce (4:13–4:22); priorizar comunicación visual (6:25–7:42); no más de tres gráficas principales (6:58–7:05); exposición de hasta 15 minutos (8:19–8:30). Los capítulos ofrecen el detalle fuera del recorrido principal.
+
+## GitHub Pages
+
+El flujo `.github/workflows/pages.yml` exporta `out/`. `NEXT_PUBLIC_BASE_PATH` se configura con la ruta suministrada por Pages; las imágenes y la navegación GSAP respetan esa base.

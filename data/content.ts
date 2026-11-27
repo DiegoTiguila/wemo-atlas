@@ -9,7 +9,8 @@ export const chapters = [
  {slug:'inversion',title:'Inversión inicial',tag:'El punto de partida'},
  {slug:'ingresos',title:'Modelo de ingresos',tag:'Cuatro formas de crear valor'},
  {slug:'proyeccion',title:'Proyección financiera',tag:'Una mirada a 24 meses'},
- {slug:'conclusiones',title:'Conclusiones',tag:'El siguiente capítulo'},
+ {slug:'conclusiones',title:'Conclusiones',tag:'Rentabilidad, sensibilidad y decisión de inversión.'},
+ {slug:'preguntas',title:'Preguntas y respuestas',tag:'Las 18 preguntas del reporte financiero de Diego y Regina.'},
 ] as const;
 export const chapterNumber = (index:number) => String(index+1).padStart(2,'0');
 export const businesses=['Cine & VFX','Comercial & digital','Coworking creativo','Residencias creativas'];

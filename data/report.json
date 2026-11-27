@@ -1,0 +1,177 @@
+{
+  "date": "27 de noviembre de 2026",
+  "preoperative": 1785750,
+  "workingCapital": 614520,
+  "initial": 2400270,
+  "annual": [
+    {
+      "name": "Ingresos por ventas",
+      "year1": 10905500,
+      "year2": 12640500
+    },
+    {
+      "name": "Costos de ventas",
+      "year1": 6671160,
+      "year2": 6842480
+    },
+    {
+      "name": "Utilidad bruta",
+      "year1": 4234340,
+      "year2": 5798020
+    },
+    {
+      "name": "Gastos de administración",
+      "year1": 2882400,
+      "year2": 2906400
+    },
+    {
+      "name": "Gastos de venta",
+      "year1": 219374.3,
+      "year2": 237819.6
+    },
+    {
+      "name": "Utilidad operativa",
+      "year1": 1132565.7,
+      "year2": 2653800.4
+    },
+    {
+      "name": "Depreciación",
+      "year1": 612375,
+      "year2": 612375
+    },
+    {
+      "name": "Gasto financiero",
+      "year1": 0,
+      "year2": 0
+    },
+    {
+      "name": "Utilidad antes de impuestos",
+      "year1": 520190.7,
+      "year2": 2041425.4
+    },
+    {
+      "name": "Impuestos",
+      "year1": 156057.21,
+      "year2": 612427.62
+    },
+    {
+      "name": "Utilidad neta",
+      "year1": 364133.49,
+      "year2": 1428997.78
+    }
+  ],
+  "services": [
+    {
+      "name": "VFX cinematográfico",
+      "short": "Cine & VFX",
+      "price": 750000,
+      "unit": "producción",
+      "audience": "Productoras de cine, series y animación",
+      "process": "CGI, composición, simulaciones, iluminación y render",
+      "revenue": [
+        6000000,
+        6750000
+      ],
+      "gross": 53.26,
+      "operating": 40.89,
+      "sales": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "VFX Comercial",
+      "short": "Comercial & digital",
+      "price": 180000,
+      "unit": "servicio",
+      "audience": "Marcas, agencias y productoras publicitarias",
+      "process": "Animación de producto, motion graphics y piezas digitales",
+      "revenue": [
+        3960000,
+        4680000
+      ],
+      "gross": 30.65,
+      "operating": 12.03,
+      "sales": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Coworking en VFX",
+      "short": "Coworking creativo",
+      "price": 500,
+      "unit": "servicio",
+      "audience": "Artistas, estudiantes y freelancers",
+      "process": "Acceso a estaciones, software y espacio compartido",
+      "revenue": [
+        237500,
+        514500
+      ],
+      "gross": 28.95,
+      "operating": -173.66,
+      "sales": [
+        6,
+        74,
+        91
+      ]
+    },
+    {
+      "name": "Residencia creativa",
+      "short": "Residencias creativas",
+      "price": 12000,
+      "unit": "servicio",
+      "audience": "Artistas y creadores con proyectos propios",
+      "process": "Espacio de trabajo, acompañamiento y comunidad creativa",
+      "revenue": [
+        708000,
+        696000
+      ],
+      "gross": 26.59,
+      "operating": -82.68,
+      "sales": [
+        5,
+        4,
+        4
+      ]
+    }
+  ],
+  "investment": [
+    {
+      "name": "Equipo",
+      "value": 1272500
+    },
+    {
+      "name": "Software",
+      "value": 294250
+    },
+    {
+      "name": "Mobiliario",
+      "value": 120000
+    },
+    {
+      "name": "Utensilios",
+      "value": 54000
+    },
+    {
+      "name": "Maquinaria",
+      "value": 40000
+    },
+    {
+      "name": "Publicidad",
+      "value": 5000
+    }
+  ],
+  "sensitivity": {
+    "sales": -12,
+    "prices": -11
+  },
+  "milestones": {
+    "firstMonthly": 2,
+    "firstRecovery": 18,
+    "sustainedRecovery": 20,
+    "verified": false
+  }
+}
