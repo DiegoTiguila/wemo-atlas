@@ -119,7 +119,6 @@ export function CostStructure(){
 export function ConclusionsReport(){
  return <div className="operation-data"><SectionSummary>La rentabilidad de WeMo depende principalmente de los proyectos de cine y publicidad. La proyección muestra una recuperación sostenida cerca del mes 20. Para llegar a ese punto necesitamos mantener proyectos suficientes y controlar los gastos del estudio.</SectionSummary>
   <div className="report-decision"><h3>Invertir, con condiciones.</h3><p>WeMo proyecta {formatMXN(report.annual[10].year1+report.annual[10].year2)} de utilidad neta en 24 meses. Consideraríamos invertir con una cartera de clientes y proyectos confirmados que ayuden a cubrir la nómina, la renta y las licencias desde el arranque.</p></div>
-  <div className="report-cost-notes"><div><h3>Caída del 12% en ventas</h3><p>En el análisis de WeMo, una caída aproximada del 12% en las ventas acerca la utilidad antes de impuestos a cero. La nómina, la renta y las licencias siguen pesando aunque tengamos menos proyectos.</p></div><div><h3>Reducción del 11% en precios</h3><p>Una reducción aproximada del 11% en los precios también acerca esa utilidad a cero. Cobrar menos por nuestros servicios deja menos dinero para cubrir la estructura del estudio.</p></div></div>
   
   <p className="report-takeaway">Nuestro reto es sostener la demanda de VFX y encontrar una forma de operar el coworking y las residencias que sus ingresos puedan mantener.</p>
  </div>;
