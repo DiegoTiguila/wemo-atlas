@@ -52,3 +52,17 @@ El flujo `.github/workflows/pages.yml` exporta `out/`. `NEXT_PUBLIC_BASE_PATH` s
 Las cinco dimensiones de la infografía están vinculadas en la guía desplegable de la portada. Se hacen visibles perfil y necesidad del cliente, canales por público, ventas de ambos años y la distribución de ingresos entre producción, administración, venta y utilidad operativa. Las 18 preguntas corresponden a los nueve temas EDC. Faltan validar la tabla mensual de Curva J, el desglose actualizado de directos/mano de obra/indirectos y la utilidad por estrategia comercial; no se asigna una calificación automática.
 
 La Curva J permite alternar series, consultar un periodo con teclado, leer datos aproximados en tabla y respetar movimiento reducido. El resto de las gráficas se sigue dibujando nativamente en SVG con Recharts. No se usan imágenes de gráficas.
+
+## Cédulas de sección · 30/11/2026
+
+`data/section-summaries.json` conserva los valores publicados en los cuatro avances: gastos administrativos, mobiliario, personal y servicios/productos. Cada fila guarda su rango y cada grupo su archivo y hoja. `scripts/import-section-summaries.py [directorio_fuente]` regenera el JSON y verifica cantidades, subtotales, componentes unitarios y repartos. Los Excel de origen se leen sin modificarse y contienen valores estáticos, sin fórmulas.
+
+Los filtros conservan el orden cine, comercial, coworking, residencias. Se aplican a costos unitarios, asignaciones explícitas de personal y el reparto de oficina 20/20/30/30. El personal administrativo no tiene reparto publicado. Para activos se filtra uso documentado, sin dividir su costo: solo la impresora 3D identifica coworking y residencias; el resto se mantiene en un inventario sin asignación. Mantenimiento se muestra consolidado, porque no publica porcentajes por línea.
+
+Validación: inversión física 1,486,500 MXN, consistente con cuatro categorías del reporte. Oficina 107,200/mes + personal administrativo 135,000/mes = 242,200/mes; anualizado coincide con administración del año 2 (2,906,400), pero supera el año 1 en 24,000. `Otros Gastos` repite el subtotal sin detalle y no se duplica. Personal operativo registra 584,200 de referencia mensual, frente a 352,200 de asignaciones explícitas; quedan 232,000 sin conciliar. Se preservan los subtotales por grupo y las asignaciones tal como están, sin multiplicarlas por personas de nuevo. Composición digital no tiene asignación publicada. Hay días/semana superiores a siete. Render de cine publica 81,000, mientras 30 × 45 / 1 da 1,350; falta confirmar unidad o factor. Coworking registra 4,023.17 de costo por servicio frente al precio de 500 del PDF sin unidad temporal; se solicita confirmar duración y unidad antes de compararlos. Los costos unitarios de materia prima y mano de obra suman sus totales publicados, pero no se usan para recalcular márgenes sin resolver unidades, periodo y repartos.
+
+Las proyecciones consolidadas, la Curva J aproximada y los márgenes del PDF siguen identificados por su fuente. Estos cuatro resúmenes no incluyen tabla mensual de caja ni utilidad por canal. No se reconstruyen resultados consolidados mezclando cédulas no conciliadas.
+
+### Referencia consolidada vigente
+
+Se usa `Resumen_resultados 3549-5.pdf` (generado el 30/11/2026 a las 14:59). Se compararon las 13 páginas con la versión 3549-4: el texto coincide al excluir la fecha y todas las imágenes embebidas coinciden por SHA-256. No cambiaron cifras ni gráficas. Las referencias de la página y los metadatos apuntan a 3549-5.

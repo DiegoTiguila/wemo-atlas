@@ -2,7 +2,7 @@
 import {ResponsiveContainer,BarChart,Bar,LineChart,Line,XAxis,YAxis,CartesianGrid,Tooltip,PieChart,Pie,Cell} from 'recharts';
 import {formatMXN} from '@/data/finance';
 import type {Datum} from '@/data/content';
-const piePalette=['#d4ff44','#a5a0ff','#71d7b0','#ffbc78','#f795c0'];
+const piePalette=['#d4ff44','#a5a0ff','#71d7b0','#ffbc78','#f795c0','#79baff','#f2db7d','#ed9275'];
 export const pieColor=(index:number)=>piePalette[index%piePalette.length];
 export const formatShare=(fraction:number)=>new Intl.NumberFormat('es-MX',{style:'percent',maximumFractionDigits:1}).format(fraction);
 export default function Chart({kind='bar',data=[],months=false,labels,lineLabel,format}:{kind?:'bar'|'line'|'pie';data?:Datum[]|null;months?:boolean;labels?:readonly string[];lineLabel?:string;format?:'mxn'}){

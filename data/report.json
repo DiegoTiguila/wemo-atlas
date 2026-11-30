@@ -1,5 +1,5 @@
 {
-  "date": "27 de noviembre de 2026",
+  "date": "30 de noviembre de 2026",
   "preoperative": 1785750,
   "workingCapital": 614520,
   "initial": 2400270,
@@ -177,5 +177,6 @@
     "firstRecovery": 18,
     "sustainedRecovery": 20,
     "verified": false
-  }
+  },
+  "source": "Resumen_resultados 3549-5.pdf"
 }

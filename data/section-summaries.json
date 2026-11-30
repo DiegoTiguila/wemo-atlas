@@ -1,0 +1,528 @@
+{
+  "date": "30/11/2026",
+  "sources": {
+    "gasto_admin": {
+      "file": "avance_gasto_admin_3549_Regina Monsalvo Servin .xlsx",
+      "sheet": "Avance Administrativo"
+    },
+    "mobiliario": {
+      "file": "avance_mobiliario_3549_Regina Monsalvo Servin .xlsx",
+      "sheet": "Avance Infraestructura"
+    },
+    "personal": {
+      "file": "avance_personal_3549_Regina Monsalvo Servin .xlsx",
+      "sheet": "Avance RH"
+    },
+    "servicios_productos": {
+      "file": "avance_servicios_productos_3549_Regina Monsalvo Servin .xlsx",
+      "sheet": "Avance PyS"
+    }
+  },
+  "office": [
+    {
+      "name": "Arrendamiento del espacio de trabajo",
+      "monthly": 50000.0,
+      "source": "A3:B3"
+    },
+    {
+      "name": "Internet de alta velocidad",
+      "monthly": 1500.0,
+      "source": "A4:B4"
+    },
+    {
+      "name": "Electricidad y climatización",
+      "monthly": 14000.0,
+      "source": "A5:B5"
+    },
+    {
+      "name": "Amenities - Café",
+      "monthly": 4200.0,
+      "source": "A6:B6"
+    },
+    {
+      "name": "Seguridad",
+      "monthly": 20000.0,
+      "source": "A7:B7"
+    },
+    {
+      "name": "Servicios Contables",
+      "monthly": 15000.0,
+      "source": "A8:B8"
+    },
+    {
+      "name": "Articulos de aseo",
+      "monthly": 2500.0,
+      "source": "A9:B9"
+    }
+  ],
+  "officeShares": [
+    [
+      20.0,
+      20.0,
+      30.0,
+      30.0
+    ],
+    [
+      20.0,
+      20.0,
+      30.0,
+      30.0
+    ]
+  ],
+  "labor": [
+    {
+      "name": "Supervisor de VFX",
+      "type": "monthly",
+      "people": 1,
+      "salary": 40000.0,
+      "subtotal": 40000.0,
+      "days": 5.0,
+      "hours": 8.0,
+      "hourRate": 250.0,
+      "allocations": [
+        40000.0,
+        null,
+        null,
+        null
+      ],
+      "source": "A3:F3; D18:E18"
+    },
+    {
+      "name": "Reclutador",
+      "type": "monthly",
+      "people": 1,
+      "salary": 13000.0,
+      "subtotal": 13000.0,
+      "days": 3.0,
+      "hours": 8.0,
+      "hourRate": 135.41666666666666,
+      "allocations": [
+        null,
+        null,
+        null,
+        13000.0
+      ],
+      "source": "A4:F4; D19:E19"
+    },
+    {
+      "name": "Artistas 3D, Animador de CGI y simulación Comercial",
+      "type": "monthly",
+      "people": 3,
+      "salary": 35000.0,
+      "subtotal": 105000.0,
+      "days": 5.0,
+      "hours": 8.0,
+      "hourRate": 218.75,
+      "allocations": [
+        null,
+        35000.0,
+        null,
+        null
+      ],
+      "source": "A5:F5; D20:E20"
+    },
+    {
+      "name": "Coordinador del espacio",
+      "type": "monthly",
+      "people": 1,
+      "salary": 20000.0,
+      "subtotal": 20000.0,
+      "days": 6.0,
+      "hours": 8.0,
+      "hourRate": 104.16666666666667,
+      "allocations": [
+        5000.0,
+        5000.0,
+        5000.0,
+        5000.0
+      ],
+      "source": "A6:F6; D21:E21"
+    },
+    {
+      "name": "Técnico del taller",
+      "type": "monthly",
+      "people": 1,
+      "salary": 18000.0,
+      "subtotal": 18000.0,
+      "days": 6.0,
+      "hours": 8.0,
+      "hourRate": 93.75,
+      "allocations": [
+        null,
+        null,
+        9000.0,
+        9000.0
+      ],
+      "source": "A7:F7; D22:E22"
+    },
+    {
+      "name": "Artistas 3D, Animador de CGI y simulación",
+      "type": "monthly",
+      "people": 3,
+      "salary": 25000.0,
+      "subtotal": 75000.0,
+      "days": 5.0,
+      "hours": 8.0,
+      "hourRate": 156.25,
+      "allocations": [
+        25000.0,
+        null,
+        null,
+        null
+      ],
+      "source": "A8:F8; D23:E23"
+    },
+    {
+      "name": "Productor",
+      "type": "monthly",
+      "people": 1,
+      "salary": 30000.0,
+      "subtotal": 30000.0,
+      "days": 8.0,
+      "hours": 5.0,
+      "hourRate": 187.5,
+      "allocations": [
+        30000.0,
+        null,
+        null,
+        null
+      ],
+      "source": "A9:F9; D24:E24"
+    },
+    {
+      "name": "Artista de Composición Digital",
+      "type": "monthly",
+      "people": 2,
+      "salary": 35000.0,
+      "subtotal": 70000.0,
+      "days": 5.0,
+      "hours": 8.0,
+      "hourRate": 218.75,
+      "allocations": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "source": "A10:F10; D25:E25"
+    },
+    {
+      "name": "Director creativo",
+      "type": "monthly",
+      "people": 1,
+      "salary": 40000.0,
+      "subtotal": 40000.0,
+      "days": 5.0,
+      "hours": 8.0,
+      "hourRate": 250.0,
+      "allocations": [
+        40000.0,
+        null,
+        null,
+        null
+      ],
+      "source": "A11:F11; D26:E26"
+    },
+    {
+      "name": "Artista de composición digital comercial",
+      "type": "monthly",
+      "people": 2,
+      "salary": 30000.0,
+      "subtotal": 60000.0,
+      "days": 5.0,
+      "hours": 8.0,
+      "hourRate": 187.5,
+      "allocations": [
+        null,
+        30000.0,
+        null,
+        null
+      ],
+      "source": "A12:F12; D27:E27"
+    },
+    {
+      "name": "Productor Comercial",
+      "type": "monthly",
+      "people": 1,
+      "salary": 30000.0,
+      "subtotal": 30000.0,
+      "days": 5.0,
+      "hours": 8.0,
+      "hourRate": 187.5,
+      "allocations": [
+        null,
+        30000.0,
+        null,
+        null
+      ],
+      "source": "A13:F13; D28:E28"
+    },
+    {
+      "name": "Director Creativo Comercial",
+      "type": "monthly",
+      "people": 1,
+      "salary": 40000.0,
+      "subtotal": 40000.0,
+      "days": 5.0,
+      "hours": 8.0,
+      "hourRate": 250.0,
+      "allocations": [
+        null,
+        40000.0,
+        null,
+        null
+      ],
+      "source": "A14:F14; D29:E29"
+    },
+    {
+      "name": "Mentor y asesor de proyectos",
+      "type": "hourly",
+      "people": 1,
+      "salary": 19200.0,
+      "subtotal": 19200.0,
+      "days": 8.0,
+      "hours": 4.0,
+      "hourRate": 600.0,
+      "allocations": [
+        null,
+        null,
+        5760.0,
+        13440.0
+      ],
+      "source": "A34:F34; D39:E39"
+    },
+    {
+      "name": "Artistas Freelancers",
+      "type": "hourly",
+      "people": 2,
+      "salary": 12000.0,
+      "subtotal": 24000.0,
+      "days": 15.0,
+      "hours": 4.0,
+      "hourRate": 200.0,
+      "allocations": [
+        6000.0,
+        6000.0,
+        null,
+        null
+      ],
+      "source": "A35:F35; D40:E40"
+    }
+  ],
+  "adminStaff": [
+    {
+      "name": "Personal de limpieza",
+      "people": 1,
+      "salary": 9000.0,
+      "subtotal": 9000.0,
+      "source": "A49:G49"
+    },
+    {
+      "name": "Contador",
+      "people": 1,
+      "salary": 14000.0,
+      "subtotal": 14000.0,
+      "source": "A50:G50"
+    },
+    {
+      "name": "Sistemas y TI",
+      "people": 2,
+      "salary": 20000.0,
+      "subtotal": 40000.0,
+      "source": "A51:G51"
+    },
+    {
+      "name": "Asistente administrativo",
+      "people": 1,
+      "salary": 20000.0,
+      "subtotal": 20000.0,
+      "source": "A52:G52"
+    },
+    {
+      "name": "Productor Ejecutivo",
+      "people": 1,
+      "salary": 40000.0,
+      "subtotal": 40000.0,
+      "source": "A53:G53"
+    },
+    {
+      "name": "Community Manager",
+      "people": 1,
+      "salary": 12000.0,
+      "subtotal": 12000.0,
+      "source": "A54:G54"
+    }
+  ],
+  "assets": [
+    {
+      "name": "Impresora 3D FDM",
+      "category": "Maquinaria",
+      "unitCost": 40000.0,
+      "quantity": 1,
+      "total": 40000.0,
+      "businesses": [
+        2,
+        3
+      ],
+      "source": "A3:G3"
+    },
+    {
+      "name": "Escritorios, sillas y mesas de taller",
+      "category": "Mobiliario",
+      "unitCost": 8000.0,
+      "quantity": 15.0,
+      "total": 120000.0,
+      "businesses": null,
+      "source": "A14:E14"
+    },
+    {
+      "name": "Servidor NAS y almacenamiento centralizado",
+      "category": "Equipo",
+      "unitCost": 65000.0,
+      "quantity": 1.0,
+      "total": 65000.0,
+      "businesses": null,
+      "source": "A19:E19"
+    },
+    {
+      "name": "No-break y reguladores por estación",
+      "category": "Equipo",
+      "unitCost": 3500.0,
+      "quantity": 15.0,
+      "total": 52500.0,
+      "businesses": null,
+      "source": "A20:E20"
+    },
+    {
+      "name": "Estaciones de trabajo de alto rendimiento",
+      "category": "Equipo",
+      "unitCost": 65000.0,
+      "quantity": 15.0,
+      "total": 975000.0,
+      "businesses": null,
+      "source": "A21:E21"
+    },
+    {
+      "name": "Monitores profesionales y periféricos",
+      "category": "Equipo",
+      "unitCost": 12000.0,
+      "quantity": 15.0,
+      "total": 180000.0,
+      "businesses": null,
+      "source": "A22:E22"
+    },
+    {
+      "name": "Equipos de red y seguridad informática",
+      "category": "Utensilios",
+      "unitCost": 8000.0,
+      "quantity": 3.0,
+      "total": 24000.0,
+      "businesses": null,
+      "source": "A27:E27"
+    },
+    {
+      "name": "Herramientas y accesorios de postprocesado",
+      "category": "Utensilios",
+      "unitCost": 10000.0,
+      "quantity": 3.0,
+      "total": 30000.0,
+      "businesses": null,
+      "source": "A28:E28"
+    }
+  ],
+  "indirect": [
+    {
+      "name": "Mantenimiento y soporte técnico",
+      "start": 1,
+      "end": 24,
+      "monthly": 5000.0,
+      "source": "A8:E8"
+    },
+    {
+      "name": "Mantenimiento y refacciones de maquinaria",
+      "start": 1,
+      "end": 24,
+      "monthly": 5000.0,
+      "source": "A9:E9"
+    }
+  ],
+  "services": [
+    {
+      "name": "VFX cinematográfico",
+      "materials": 99000.0,
+      "labor": 7899.041666666667,
+      "total": 106899.04166666667,
+      "source": "A30:E30",
+      "requirements": [
+        {
+          "name": "Render farm externa",
+          "unitsPerPack": 1.0,
+          "packPrice": 30.0,
+          "unitsRequired": 45.0,
+          "cost": 81000.0,
+          "source": "A8:E8"
+        },
+        {
+          "name": "Almacenamiento físico",
+          "unitsPerPack": 1.0,
+          "packPrice": 18000.0,
+          "unitsRequired": 1.0,
+          "cost": 18000.0,
+          "source": "A9:E9"
+        }
+      ]
+    },
+    {
+      "name": "VFX Comercial",
+      "materials": 580.0,
+      "labor": 8467.166666666668,
+      "total": 9047.166666666668,
+      "source": "A31:E31",
+      "requirements": [
+        {
+          "name": "Render farm externa",
+          "unitsPerPack": 1.0,
+          "packPrice": 30.0,
+          "unitsRequired": 15.0,
+          "cost": 450.0,
+          "source": "A15:E15"
+        },
+        {
+          "name": "Almacenamiento y respaldos por proyecto",
+          "unitsPerPack": 1.0,
+          "packPrice": 130.0,
+          "unitsRequired": 1.0,
+          "cost": 130.0,
+          "source": "A16:E16"
+        }
+      ]
+    },
+    {
+      "name": "Coworking en VFX",
+      "materials": 0,
+      "labor": 4023.166666666667,
+      "total": 4023.166666666667,
+      "source": "A29:E29",
+      "requirements": []
+    },
+    {
+      "name": "Residencia creativa",
+      "materials": 0,
+      "labor": 5117.333333333333,
+      "total": 5117.333333333333,
+      "source": "A32:E32",
+      "requirements": []
+    }
+  ],
+  "totals": {
+    "laborSubtotal": 584200.0,
+    "explicitLaborAllocation": 352200.0,
+    "unreconciledLabor": 232000.0,
+    "officeMonthly": 107200,
+    "adminPersonnelMonthly": 135000,
+    "adminMonthly": 242200,
+    "adminAnnualReference": 2906400,
+    "adminAnnualYear1Difference": 24000,
+    "physicalInvestment": 1486500.0
+  }
+}
