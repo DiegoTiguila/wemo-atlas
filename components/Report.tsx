@@ -60,7 +60,7 @@ export function RevenueResults(){
 export function AnnualResults(){
  return <div className="operation-data"><SectionSummary>Seguimos el dinero desde las ventas hasta la ganancia final. Restamos los costos, gastos e impuestos para comparar los resultados del primer y segundo año.</SectionSummary>
   <div className="metrics">{[0,1].map(i=><div key={i}><span>Margen operativo · Año {i+1}</span><strong>{pct(report.annual[5][i===0?'year1':'year2']/report.annual[0][i===0?'year1':'year2']*100)}</strong></div>)}<div><span>Utilidad neta · 24 meses</span><strong>{formatMXN(report.annual[10].year1+report.annual[10].year2)}</strong></div></div>
-  <DataTable headers={['Concepto','Año 1 (MXN)','Año 2 (MXN)']} rows={report.annual.map(r=>[r.name,formatMXN(r.year1),formatMXN(r.year2)])}/>
+  <DataTable headers={['Concepto','Año 1 (MXN)','Año 2 (MXN)']} rows={report.annual.filter(r=>r.year1!==0||r.year2!==0).map(r=>[r.name,formatMXN(r.year1),formatMXN(r.year2)])}/>
   
  </div>;
 }
