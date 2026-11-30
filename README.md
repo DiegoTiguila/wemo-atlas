@@ -66,3 +66,9 @@ Las proyecciones consolidadas, la Curva J aproximada y los márgenes del PDF sig
 ### Referencia consolidada vigente
 
 Se usa `Resumen_resultados 3549-5.pdf` (generado el 30/11/2026 a las 14:59). Se compararon las 13 páginas con la versión 3549-4: el texto coincide al excluir la fecha y todas las imágenes embebidas coinciden por SHA-256. No cambiaron cifras ni gráficas. Las referencias de la página y los metadatos apuntan a 3549-5.
+
+## Versión de presentación
+
+La introducción muestra «WeMo» y el objetivo íntegro de la página 1 de `Resumen_resultados 3549-5.pdf`. Se retiraron de la interfaz las observaciones de auditoría, guías de evaluación, métodos de importación y mensajes de pendientes. La evidencia de conciliación anterior permanece en esta documentación y en los datos de origen. No se alteraron los salarios ni las asignaciones publicadas. Las cantidades aproximadas de Curva J conservan su símbolo y unidad en gráficas y tablas.
+
+La diferencia de personal (232,000) se concentra en cinco filas de `Avance RH`: E20 vs F5 (70,000), E23 vs F8 (50,000), E27 vs F12 (30,000), E40 vs F35 (12,000) y E25 vs F10 (70,000 sin asignación). Para conciliar el costo del grupo, E20 sería 105,000; E23 75,000; E27 60,000; E40 12,000 por línea si se mantiene el reparto 50/50. Los 70,000 de composición digital deben distribuirse según su dedicación real. Son propuestas de corrección de las cédulas, no cambios aplicados a los datos publicados ni a los archivos fuente.
