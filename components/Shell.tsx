@@ -43,7 +43,7 @@ export default function Shell({children}:{children:React.ReactNode}){
   const base=process.env.NEXT_PUBLIC_BASE_PATH||'';
   if(href)navigate(e,base&&href.startsWith(base+'/')?href.slice(base.length):href);
  }}}>
- <a className="skip" href="#main">Ir al contenido</a><header><Link data-route data-top-brand href="/" className="wordmark">[{project.name}]<span>®</span></Link><span className="header-note">ATLAS FINANCIERO<br/>ESTUDIO DE VFX CREATIVO / MÉXICO</span><button className="menu-button" aria-expanded={menu} aria-controls="index" onClick={()=>setMenu(!menu)}>{menu?'Cerrar −':'Índice +'}</button></header>
+ <a className="skip" href="#main">Ir al contenido</a><header><Link data-route data-top-brand href="/" className="wordmark">[{project.name}]<span>®</span></Link><span className="header-note">ATLAS FINANCIERO<br/>ESTUDIO DE VFX CREATIVO / MÉXICO</span><button className="menu-button" aria-expanded={menu} aria-controls="index" onClick={()=>setMenu(!menu)}>{menu?'Cerrar':'Índice +'}</button></header>
  {menu&&<nav id="index" className="index"><Link data-route href="/">00 / Inicio</Link>{chapters.map((c,i)=><Link data-route href={'/capitulo/'+c.slug+'/'} key={c.slug}><small>{chapterNumber(i)}</small>{c.title}<span>↗</span></Link>)}</nav>}
  <main id="main" tabIndex={-1}><BusinessFilterProvider>{children}</BusinessFilterProvider></main><footer><Link data-route href="/" className="wordmark">[{project.name}]<span>®</span></Link><span>MODELO FINANCIERO / 30 NOV 2026</span><a href="#main">Volver arriba ↑</a></footer><div ref={veil} className="veil" aria-hidden="true"/></div>
 }

@@ -1,15 +1,15 @@
 [
   {
     "question": "¿Qué son y qué uso se les darán a los principales tres conceptos de la inversión preoperativa?",
-    "answer": "El equipo, con una inversión de $1,272,500, incluye las estaciones de trabajo y la infraestructura tecnológica para producir VFX y atender a los usuarios del estudio. El software, con una inversión de $294,250, comprende las licencias profesionales de producción digital. Finalmente, el mobiliario, con una inversión de $120,000, permite acondicionar las estaciones de trabajo y los espacios de colaboración."
+    "answer": "El equipo es la compra principal de WeMo, con $1,272,500 para estaciones de trabajo, monitores, almacenamiento y respaldo eléctrico. El software representa $294,250 y nos permite realizar composición, animación y simulación. El mobiliario suma $120,000 para acondicionar los puestos de trabajo y las áreas de colaboración."
   },
   {
     "question": "¿Cuánto se requiere de inversión inicial y qué porcentaje de la inversión inicial representa la inversión preoperativa y el flujo negativo (capital de trabajo), respectivamente?",
-    "answer": "Se requieren $2,400,270 de inversión inicial. La inversión preoperativa representa $1,785,750 (74.4%) y el capital de trabajo representa $614,520 (25.6%), destinado a cubrir los flujos negativos iniciales."
+    "answer": "WeMo necesita $2,400,270 para iniciar. La inversión preoperativa es de $1,785,750 y representa el 74.4% del total. Los $614,520 restantes son capital de trabajo y representan el 25.6%. Ese dinero sostiene la operación durante los primeros periodos de flujo negativo."
   },
   {
     "question": "¿Cuántas unidades de producto o servicio se espera vender en el mes 1, el 12 y el 24 por producto o servicio?",
-    "answer": "Esos meses las producciones de cine son más bajas de lo normal debido a la temporalidad de producción y también se ven reflejados en la contratación de freelancers.",
+    "answer": "El modelo de WeMo no registra unidades de VFX cinematográfico en los meses 1, 12 y 24. Sus proyectos se concentran en otros periodos. En esos tres cortes, VFX comercial mantiene una unidad por mes. Coworking pasa de 6 a 74 y después a 91 unidades proyectadas. Las residencias registran 5, 4 y 4 unidades.",
     "table": {
       "headers": [
         "Mes",
@@ -45,23 +45,23 @@
   },
   {
     "question": "¿Qué sucede en el mercado en los meses de mayor compra y en los meses de menor compra? (Explica la tendencia de las gráficas).",
-    "answer": "Las ventas de VFX fluctúan según los calendarios de producción audiovisual y las campañas publicitarias, con menor actividad durante vacaciones y cierres de presupuestos. El coworking presenta una tendencia creciente por la captación y recurrencia de usuarios, con descensos estacionales, mientras que las residencias mantienen mayor estabilidad por su contratación mensual. Estas son las hipótesis de estacionalidad del modelo."
+    "answer": "En WeMo, las ventas de cine y publicidad siguen los calendarios de producción audiovisual y las campañas de las marcas. Esto genera meses con más proyectos y otros con menos actividad. El coworking contempla una captación creciente de usuarios. Las residencias mantienen mayor estabilidad por su contratación mensual."
   },
   {
     "question": "¿Qué tipo de comportamiento de costos y gastos predomina: fijos o variables? ¿Por qué?",
-    "answer": "Predominan los costos y gastos fijos, ya que el estudio debe cubrir la nómina permanente, la renta, las licencias recurrentes y los servicios independientemente de las ventas. Por ello, los egresos presentan fluctuaciones menores que los ingresos."
+    "answer": "En WeMo predominan los costos y gastos fijos. La nómina permanente, la renta y las licencias se pagan aunque tengamos pocos proyectos en un mes. Por eso las salidas de dinero cambian menos que las ventas de cine y publicidad."
   },
   {
     "question": "¿Qué cambios se dan en los conceptos de costo de ventas, gasto de administración y gasto de venta del año 1 al año 2?",
-    "answer": "El costo de ventas aumenta de 6.67 a 6.84 millones de pesos debido al incremento de proyectos y los recursos necesarios para realizarlos. Los gastos administrativos se mantienen alrededor de los 2.9 millones, ya que la estructura administrativa prácticamente no cambia. Los gastos de venta aumentan de 219 a 238 mil pesos debido al mayor volumen de ventas. Al generar más ingresos sin aumentar significativamente los costos fijos, el estudio logra distribuir estos costos entre más proyectos y mejorar su margen operativo del 10.39% al 20.99%."
+    "answer": "En WeMo, el costo de ventas pasa de $6,671,160 en el primer año a $6,842,480 en el segundo. La administración pasa de $2,882,400 a $2,906,400 y los gastos de venta pasan de $219,374.30 a $237,819.60. Las ventas crecen más que estos gastos y el margen operativo mejora de 10.39% a 20.99%."
   },
   {
     "question": "¿Cuál es la línea de negocio más importante y por qué?",
-    "answer": "El VFX cinematográfico es la línea más importante por ingresos, pues genera $12,750,000 durante los 24 meses, equivalentes al 54.15% del total. Su precio de $750,000 por producción y su especialización técnica lo convierten en el principal generador de ingresos del estudio."
+    "answer": "El VFX cinematográfico es la línea que más ingresos aporta a WeMo. Proyecta $12,750,000 en los 24 meses, equivalentes al 54.15% de las ventas del estudio. Su precio de $750,000 por producción y su especialización técnica lo convierten en el principal generador de ingresos del modelo."
   },
   {
     "question": "¿Cuál es el margen bruto y operativo de cada producto y/o servicio?",
-    "answer": "El coworking y las residencias, aunque nos parece buena idea para aprovechar el espacio que no se está utilizando, tendríamos que replantear el servicio para tener un margen positivo. Con las residencias, desde el principio se pensó más en el beneficio de los artistas y promover la cultura sobre las ganancias.",
+    "answer": "En WeMo, cine y VFX comercial conservan margen operativo positivo. Coworking y residencias tienen margen bruto positivo, pero sus ingresos proyectados no cubren todos los gastos operativos asignados. Para sostenerlos necesitamos revisar precios, ocupación y costos. Las residencias también cumplen el objetivo de apoyar proyectos artísticos y culturales.",
     "table": {
       "headers": [
         "Margen",
@@ -82,50 +82,50 @@
           "Operativo",
           "40.89%",
           "12.03%",
-          "-173.66%",
-          "-82.68%"
+          "−173.66%",
+          "−82.68%"
         ]
       ]
     }
   },
   {
     "question": "Explicar la línea de negocio con mayor margen operativo. ¿Qué razones la hacen más eficiente que las demás?",
-    "answer": "VFX de cine, debido a la alta especialización técnica, por lo que puede elevarse el precio para cuadrar con el estándar de la industria, gracias a eso no se necesitan demasiados proyectos para generar más."
+    "answer": "El VFX cinematográfico tiene el mayor margen operativo de WeMo, con 40.89%. El trabajo especializado en CGI, composición y simulación permite cobrar $750,000 por producción. En el modelo, ese ingreso por proyecto absorbe mejor los recursos y gastos asignados a la línea."
   },
   {
     "question": "¿Cuál es la mejor y peor estrategia en función de la mayor o menor utilidad operativa que ofrece en las líneas de negocio?",
-    "answer": "Para las producciones tanto cinematográficas como comerciales, la mejor estrategia es Linkedin, debido a que se captan proyectos más profesionales, a diferencia de Instagram, donde no nos beneficia tanto esa estrategia. En las residencias y coworking, llegamos mejor a nuestro público objetivo con la estrategia de Facebook e Instagram, ya que artistas y estudiantes llegan más a esos canales de difusión."
+    "answer": "Para los proyectos de cine y publicidad de WeMo priorizamos LinkedIn, porque nos acerca a productoras, agencias y clientes profesionales. Instagram tiene menor utilidad para captar ese tipo de proyectos. Para coworking y residencias priorizamos Facebook e Instagram, donde conectamos con artistas y estudiantes interesados en el espacio y el acompañamiento."
   },
   {
     "question": "¿Cuáles conceptos tienen un comportamiento fijo y cuáles variables?",
-    "answer": "La nómina permanente, la renta, las licencias recurrentes y la mayor parte de los gastos administrativos son fijos. El renderizado externo, los requerimientos directos por proyecto y las comisiones de venta y cobro son variables. La contratación de freelancers genera costos temporales durante los periodos de mayor actividad."
+    "answer": "En WeMo, la nómina permanente, la renta y las licencias recurrentes se comportan como costos fijos. El render externo, los insumos por proyecto y las comisiones de venta cambian con la actividad. Los freelancers refuerzan al equipo en los periodos con mayor carga de producción."
   },
   {
     "question": "¿Cuál es el concepto más predominante durante los 24 periodos?",
-    "answer": "La mano de obra operativa es el concepto predominante, debido a la necesidad de contar con profesionales altamente especializados en VFX. En conjunto, el costo de ventas representa el 57.39% de los ingresos acumulados."
+    "answer": "La mano de obra operativa es el recurso predominante de WeMo porque producir VFX requiere supervisión, artistas 3D, composición y dirección especializada. En conjunto, el costo de ventas representa el 57.39% de los ingresos proyectados durante los 24 meses."
   },
   {
     "question": "¿En qué periodos se tienen los puntos de equilibrio y recuperación?",
-    "answer": "Según las gráficas, el primer equilibrio operativo mensual se alcanza en el mes 2. La recuperación acumulada de la inversión se observa inicialmente en el mes 18 y se sostiene a partir del mes 20, después de una ligera caída en el mes 19."
+    "answer": "En el modelo de WeMo, el primer equilibrio operativo mensual se estima cerca del mes 2. La línea sin financiamiento cruza a positivo alrededor del mes 18. Después baja ligeramente en el mes 19 y mantiene la recuperación desde cerca del mes 20."
   },
   {
     "question": "¿Por qué se tienen esa cantidad de periodos de flujo negativo?",
-    "answer": "Al inicio, el estudio necesita una inversión alta en equipo y debe cubrir sus costos fijos, aunque todavía tenga pocos clientes. Además, los proyectos audiovisuales no se contratan todos los meses, por lo que se necesita tiempo para generar suficientes ingresos y recuperar la inversión inicial."
+    "answer": "WeMo compra equipo y prepara el espacio antes de generar suficientes ingresos. Durante ese arranque también paga nómina, renta y licencias. Como los proyectos de cine y publicidad no se distribuyen de forma uniforme entre meses, necesitamos tiempo para cubrir esas salidas y recuperar la inversión inicial."
   },
   {
     "question": "¿Qué porcentaje de variación negativa en ventas permite tener utilidad antes de impuestos aproximándose a cero?",
-    "answer": "Una disminución de aproximadamente el 12% en las ventas lleva la utilidad antes de impuestos a valores cercanos a cero durante los 24 meses. Esto se debe a que gran parte de los costos del estudio se mantiene constante, incluso cuando disminuye la cantidad de servicios vendidos."
+    "answer": "En el análisis de WeMo, una caída aproximada del 12% en las ventas acerca la utilidad antes de impuestos a cero durante los 24 meses. La renta, las licencias y gran parte de la nómina siguen pesando aunque vendamos menos servicios."
   },
   {
     "question": "¿Qué porcentaje de variación negativa en precio permite tener utilidad antes de impuestos aproximándose a cero?",
-    "answer": "Una disminución de aproximadamente el 11% en los precios lleva la utilidad antes de impuestos a valores cercanos a cero durante los 24 meses, ya que los costos de producción se mantienen prácticamente iguales mientras disminuyen los ingresos por cada servicio vendido."
+    "answer": "En el análisis de WeMo, una reducción aproximada del 11% en los precios acerca la utilidad antes de impuestos a cero. Cobrar menos por los proyectos y servicios deja menos dinero para cubrir una estructura de producción que cambia poco."
   },
   {
     "question": "En función de la información recopilada y los resultados obtenidos, ¿invertirías en este negocio? ¿Por qué?",
-    "answer": "Consideraríamos invertir en el negocio, ya que proyecta una utilidad neta acumulada de aproximadamente $1.7 millones y un margen operativo que aumenta del 10.39% al 20.99% entre ambos años. Sin embargo, el tiempo de recuperación de la inversión es relativamente largo, consolidándose hasta el mes 20, lo que representa un riesgo importante. Por ello, antes de iniciar operaciones, sería fundamental contar con una cartera de clientes establecida y, de ser posible, con proyectos ya confirmados. También sería necesario mantener un control estricto de los costos fijos y ajustar la contratación de personal a la demanda real del estudio."
+    "answer": "Consideraríamos invertir en WeMo con una cartera de clientes y proyectos confirmados. El modelo proyecta $1,793,131.27 de utilidad neta en 24 meses y un margen operativo que pasa de 10.39% a 20.99%. La recuperación sostenida se estima cerca del mes 20. Para llegar a ese punto necesitamos controlar los costos fijos, ajustar la contratación a la demanda y revisar la operación de coworking y residencias."
   },
   {
     "question": "¿Cuál fue el aprendizaje más relevante que te llevas del curso?",
-    "answer": "El aprendizaje más relevante que nos llevamos del curso es entender que una buena idea creativa no necesariamente se traduce en un negocio viable. Es fundamental conocer los costos reales de operación, establecer precios adecuados y desarrollar una estrategia comercial que permita generar ingresos suficientes. También aprendimos de la importancia de evaluar los riesgos financieros antes de invertir y de utilizar las proyecciones como una herramienta para tomar decisiones más informadas."
+    "answer": "El proyecto de WeMo nos enseñó que compartir un estudio entre varias líneas no garantiza que todas sean rentables. Cine y publicidad sostienen mejor la operación en nuestra proyección. Coworking y residencias necesitan ajustes. Aprendimos a relacionar precios, ocupación, equipo y costos antes de tomar una decisión de inversión."
   }
 ]
