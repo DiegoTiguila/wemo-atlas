@@ -130,3 +130,5 @@
 .operation-data,.source-overview{min-width:0;max-width:100%;grid-template-columns:minmax(0,1fr)}.operation-data>*{min-width:0}.report-details{min-width:0;max-width:100%}.section-data-filter{min-width:0}.section-data-filter label{min-width:0}.data-note{overflow-wrap:anywhere}
 .chapter-hero h1,.section-heading h2{overflow-wrap:anywhere}
 @media(max-width:700px){.chapter-hero h1{font-size:clamp(38px,10.5vw,52px)}}
+
+.section-summary{max-width:76ch;margin:8px 0 24px;padding-left:16px;border-left:2px solid var(--lime);color:#c5c8bf;font-size:16px;line-height:1.65}.chart-panel .section-summary{font-size:14px;margin-top:16px}.report-cost-notes+.section-summary{margin-top:20px}@media(max-width:700px){.section-summary{font-size:15px;padding-left:12px;margin-bottom:20px}}
