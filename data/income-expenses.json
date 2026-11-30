@@ -1,0 +1,127 @@
+{
+  "source": "Resumen_resultados 3549-5.pdf, páginas 2, 4, 5 y 7",
+  "incomeMethod": "Puntos enteros transcritos de la gráfica y contrastados con ingresos anuales y precios de las páginas 2 y 7.",
+  "expenseMethod": "Lectura de los puntos de egresos de la página 5, calibrados entre 0 y 2500000 MXN y redondeados a 10000 MXN. Son aproximaciones, no importes contables mensuales.",
+  "months": [
+    {
+      "month": 1,
+      "income": 243000,
+      "expenses": 680000
+    },
+    {
+      "month": 2,
+      "income": 995000,
+      "expenses": 850000
+    },
+    {
+      "month": 3,
+      "income": 427500,
+      "expenses": 760000
+    },
+    {
+      "month": 4,
+      "income": 1181000,
+      "expenses": 890000
+    },
+    {
+      "month": 5,
+      "income": 1365000,
+      "expenses": 890000
+    },
+    {
+      "month": 6,
+      "income": 1188000,
+      "expenses": 820000
+    },
+    {
+      "month": 7,
+      "income": 260500,
+      "expenses": 690000
+    },
+    {
+      "month": 8,
+      "income": 1191500,
+      "expenses": 800000
+    },
+    {
+      "month": 9,
+      "income": 1196500,
+      "expenses": 890000
+    },
+    {
+      "month": 10,
+      "income": 1203500,
+      "expenses": 890000
+    },
+    {
+      "month": 11,
+      "income": 1389000,
+      "expenses": 890000
+    },
+    {
+      "month": 12,
+      "income": 265000,
+      "expenses": 760000
+    },
+    {
+      "month": 13,
+      "income": 266500,
+      "expenses": 760000
+    },
+    {
+      "month": 14,
+      "income": 1203500,
+      "expenses": 800000
+    },
+    {
+      "month": 15,
+      "income": 458500,
+      "expenses": 690000
+    },
+    {
+      "month": 16,
+      "income": 1213000,
+      "expenses": 820000
+    },
+    {
+      "month": 17,
+      "income": 1397000,
+      "expenses": 890000
+    },
+    {
+      "month": 18,
+      "income": 1218500,
+      "expenses": 890000
+    },
+    {
+      "month": 19,
+      "income": 462500,
+      "expenses": 760000
+    },
+    {
+      "month": 20,
+      "income": 1211000,
+      "expenses": 860000
+    },
+    {
+      "month": 21,
+      "income": 1215000,
+      "expenses": 890000
+    },
+    {
+      "month": 22,
+      "income": 1580500,
+      "expenses": 890000
+    },
+    {
+      "month": 23,
+      "income": 2141000,
+      "expenses": 1000000
+    },
+    {
+      "month": 24,
+      "income": 273500,
+      "expenses": 760000
+    }
+  ]
+}

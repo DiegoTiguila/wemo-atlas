@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
 import SectionSummary from './SectionSummary';
+import IncomeExpenses from './IncomeExpenses';
 import report from '@/data/report.json';
 import {AssetData} from './SectionData';
 import {AnnualResults,CashflowResults,CommercialReport,ConclusionsReport,CostReport,InvestmentReport,MarginResults,QuestionsReport,RevenueResults} from './Report';
@@ -18,7 +19,7 @@ export function Section({index,detail=false}:{index:number;detail?:boolean}){
  {c.slug==='costos'&&<CostReport kind="direct"/>}
  {c.slug==='gastos-administrativos'&&<CostReport kind="administration" chart/>}
  {c.slug==='estrategias-comerciales'&&<CommercialReport/>}
- {c.slug==='ingresos'&&<RevenueResults/>}
+ {c.slug==='ingresos'&&<><h3 className="report-subheading">Ingresos vs. egresos</h3><IncomeExpenses/><RevenueResults/></>}
  {c.slug==='proyeccion'&&<CashflowResults/>}
  {c.slug==='preguntas'&&<QuestionsReport/>}
  {c.slug==='conclusiones'&&<><MarginResults/><AnnualResults/><ConclusionsReport/></>}
