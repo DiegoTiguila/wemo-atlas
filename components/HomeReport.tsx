@@ -11,7 +11,7 @@ export default function HomeReport(){
   <ReportSection id="inversion" n="03" title="El punto de partida" link="/capitulo/inversion/"><InvestmentReport/></ReportSection>
   <ReportSection id="ingresos" n="04" title="Qué genera los ingresos" link="/capitulo/ingresos/"><RevenueResults/><h3 className="report-subheading">Cómo llegamos a cada cliente</h3><CommercialReport/></ReportSection>
   <ReportSection id="rentabilidad" n="05" title="Ingresar no es ganar" link="/capitulo/conclusiones/"><MarginResults/><details className="report-details"><summary>Estado de resultados · Año 1 vs Año 2</summary><AnnualResults/></details></ReportSection>
-  <ReportSection id="proyeccion" n="06" title="Cuándo se recupera" link="/capitulo/proyeccion/"><CashflowResults/></ReportSection>
+  <ReportSection id="proyeccion" n="06" title="Curva J" link="/capitulo/proyeccion/"><CashflowResults/></ReportSection>
   <ReportSection id="conclusiones" n="07" title="La decisión"><ConclusionsReport/></ReportSection>
   <ReportSection id="preguntas" n="08" title="Preguntas y respuestas" link="/capitulo/preguntas/"><QuestionsReport/></ReportSection>
   <div className="report-provenance"><p>Fuente: Reporte financiero WeMo · 30 de noviembre de 2026. Proyección a 24 meses · MXN.</p><Link href="/capitulo/preguntas/" data-route>Consultar las 18 respuestas ↗</Link></div>

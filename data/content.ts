@@ -8,7 +8,7 @@ export const chapters = [
  {slug:'estrategias-comerciales',title:'Estrategias comerciales',tag:'Acciones comerciales por línea de negocio.'},
  {slug:'inversion',title:'Inversión inicial',tag:'El punto de partida'},
  {slug:'ingresos',title:'Modelo de ingresos',tag:'Cuatro formas de crear valor'},
- {slug:'proyeccion',title:'Proyección financiera',tag:'Una mirada a 24 meses'},
+ {slug:'proyeccion',title:'Curva J',tag:'Punto de equilibrio y recuperación de la inversión.'},
  {slug:'conclusiones',title:'Conclusiones',tag:'Rentabilidad, sensibilidad y decisión de inversión.'},
  {slug:'preguntas',title:'Preguntas y respuestas',tag:'Las 18 preguntas del reporte financiero de Diego y Regina.'},
 ] as const;

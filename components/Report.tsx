@@ -85,7 +85,7 @@ export function MarginResults(){
 
 export function CashflowResults(){
  return <div className="operation-data">
-  <SectionSummary>Comparamos el dinero acumulado con y sin financiamiento. En la línea sin financiamiento, pasar de negativo a positivo señala la recuperación de la inversión; las cifras son aproximadas.</SectionSummary>
+  <SectionSummary>La Curva J ayuda a entender el punto de equilibrio y la recuperación de la inversión. El equilibrio mensual llega cuando los ingresos del mes cubren sus costos y gastos; la recuperación ocurre cuando el dinero acumulado compensa la inversión inicial. En la línea sin financiamiento, el paso de negativo a positivo señala esa recuperación.</SectionSummary>
   
   <CashflowChart/>
   <div className="metrics">{[['2','Primer equilibrio operativo mensual'],['18','Primer cruce de recuperación'],['20','Recuperación sostenida']].map(([n,label])=><div key={n}><span>{label}</span><strong>≈ Mes {n}</strong></div>)}</div>
