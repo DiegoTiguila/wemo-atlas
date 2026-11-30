@@ -78,7 +78,8 @@
         0,
         0,
         0
-      ]
+      ],
+      "need": "Resolver planos complejos de CGI, simulación y composición para cine y series."
     },
     {
       "name": "VFX Comercial",
@@ -97,7 +98,8 @@
         1,
         1,
         1
-      ]
+      ],
+      "need": "Crear piezas de producto y campañas visuales para comunicar una marca."
     },
     {
       "name": "Coworking en VFX",
@@ -116,7 +118,8 @@
         6,
         74,
         91
-      ]
+      ],
+      "need": "Acceder a equipo y software profesional sin montar un estudio propio."
     },
     {
       "name": "Residencia creativa",
@@ -135,7 +138,8 @@
         5,
         4,
         4
-      ]
+      ],
+      "need": "Desarrollar proyectos artísticos con espacio de trabajo y acompañamiento."
     }
   ],
   "investment": [

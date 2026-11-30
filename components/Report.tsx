@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import Link from 'next/link';
 import {useState} from 'react';
 import {BarChart,Bar,ResponsiveContainer,CartesianGrid,XAxis,YAxis,Tooltip,Legend,ReferenceLine} from 'recharts';
@@ -8,6 +7,8 @@ import report from '@/data/report.json';
 import questions from '@/data/questions.json';
 import {formatMXN} from '@/data/finance';
 import Chart,{pieColor} from './Chart';
+import CashflowChart from './CashflowChart';
+import cashflow from '@/data/cashflow.json';
 import {FilterScope,useBusinessFilter} from './BusinessFilter';
 
 const compact=(n:number)=>Math.abs(n)>=1e6?`${(n/1e6).toLocaleString('es-MX',{maximumFractionDigits:1})} M`:Math.abs(n)>=1000?`${Math.round(n/1000)} mil`:`${n}`;
@@ -24,6 +25,7 @@ export function InvestmentReport({chart=false}:{chart?:boolean}){
    <div><span>Capital de trabajo</span><strong>{formatMXN(report.workingCapital)}</strong><small>25.6% · cobertura de flujos negativos</small></div>
   </div>
   {chart&&<div className="chart-panel"><span className="mono">DISTRIBUCIÓN PREOPERATIVA / MXN</span><Chart kind="pie" data={report.investment} format="mxn"/></div>}
+  <div className="report-cost-notes investment-uses">{[['Equipo','Estaciones e infraestructura para producir VFX y atender a usuarios.'],['Software','Licencias profesionales para composición, CGI y simulación.'],['Mobiliario','Puestos de trabajo y espacios de colaboración.']].map(([name,use])=><div key={name}><h3>{name}</h3><p>{use}</p></div>)}</div>
   <ul className="report-ledger">{report.investment.map((r,i)=><li key={r.name}><i style={{background:pieColor(i)}}/><span>{r.name}</span><strong>{formatMXN(r.value)}</strong><small>{pct(r.value/report.preoperative*100)}</small></li>)}</ul>
   <p className="data-note">{sources.results}, p. 3. La inversión total incluye capital de trabajo; no es únicamente equipamiento.</p>
  </div>;
@@ -40,6 +42,7 @@ export function RevenueResults(){
  const sum=data.reduce((a,b)=>a+b.value,0);
  return <div className="operation-data">
   <FilterScope/>
+  <div className="metrics">{[0,1].map(y=><div key={y}><span>Ventas esperadas · Año {y+1}</span><strong>{formatMXN(data.reduce((sum,r)=>sum+r.revenue[y],0))}</strong></div>)}</div>
   <div className="report-chart-head"><p className="report-number">{formatMXN(sum)}<small>{year==='total'?'Ingresos proyectados · 24 meses':`Ingresos proyectados · Año ${year+1}`}</small></p><div className="tabs" aria-label="Periodo de ingresos">{(['total',0,1] as const).map(v=><button type="button" key={v} className={year===v?'active':''} aria-pressed={year===v} onClick={()=>setYear(v)}>{v==='total'?'24 meses':`Año ${v+1}`}</button>)}</div></div>
   <div className="report-chart" aria-label="Gráfica 1: ingresos por línea de negocio">
    <ResponsiveContainer width="100%" height="100%"><BarChart data={data} layout="vertical" margin={{top:15,right:15,bottom:15,left:0}}>
@@ -82,15 +85,13 @@ export function MarginResults(){
 }
 
 export function CashflowResults(){
- const [zoom,setZoom]=useState(false);
  return <div className="operation-data">
   <p className="report-takeaway">La utilidad no equivale al efectivo disponible: el arranque exige financiar equipo y pérdidas iniciales antes de recuperar la inversión.</p>
-  <figure className={'report-j '+(zoom?'expanded':'')}>
-   <button type="button" onClick={()=>setZoom(!zoom)} aria-expanded={zoom} aria-label={zoom?'Reducir gráfica Curva J':'Ampliar gráfica Curva J'}><Image src={`${process.env.NEXT_PUBLIC_BASE_PATH||''}/images/report/curva-j.png`} width={1730} height={740} unoptimized alt="Curva J original: flujo acumulado sin financiamiento negativo hasta cerca del mes 18, caída en el mes 19 y recuperación desde cerca del mes 20."/></button>
-   <figcaption>Gráfica 3 · Curva J original, p. 10 del resumen. Pulsa para ampliar. Se conserva la leyenda de las dos series del reporte.</figcaption>
-  </figure>
+  <p className="data-note">GRÁFICA 3 · CURVA J / RECONSTRUCCIÓN APROXIMADA</p>
+  <CashflowChart/>
   <div className="metrics">{[['2','Primer equilibrio operativo mensual'],['18','Primer cruce de recuperación'],['20','Recuperación sostenida']].map(([n,label])=><div key={n}><span>{label}</span><strong>Mes {n}*</strong></div>)}</div>
-  <p className="data-note">*Lectura aproximada del PDF de respuestas, p. 3. Pendiente de validar con la tabla numérica de Curva J. La imagen conserva la serie original, sin inventar valores mensuales ni recalcular al filtrar una línea.</p>
+  <p className="data-note">*Periodos estimados en el PDF de respuestas, p. 3. Los montos de la gráfica se leyeron visualmente del resumen, p. 10, y se redondearon a $50,000 MXN. No son la tabla mensual original. El equilibrio mensual y la recuperación acumulada son indicadores distintos; el primero no se deduce de esta curva acumulada. El flujo es consolidado y no cambia con el filtro de negocio.</p>
+  <details className="report-details"><summary>Consultar datos aproximados y método</summary><p className="data-note">{cashflow.method} Los valores con financiamiento reproducen la serie del reporte; no implican que se haya contratado deuda.</p><DataTable headers={['Periodo','Sin financiamiento ≈ MXN','Con financiamiento ≈ MXN']} rows={cashflow.rows.map(r=>[r.period,formatMXN(r.without),formatMXN(r.with)])}/></details>
  </div>;
 }
 
@@ -107,7 +108,18 @@ export function CostReport({kind='all',chart=false}:{kind?:'all'|'direct'|'indir
 }
 
 export function CommercialReport(){
- return <div className="report-cost-notes"><div><span className="mono">CINE / COMERCIAL</span><h3>LinkedIn</h3><p>El reporte lo identifica como el canal que capta proyectos más profesionales. Instagram ofrece menor utilidad para estas líneas.</p></div><div><span className="mono">COWORKING / RESIDENCIAS</span><h3>Facebook + Instagram</h3><p>Mayor afinidad con artistas y estudiantes. La recomendación viene del reporte; no se publican CAC ni retornos por canal.</p></div></div>;
+ return <div className="report-cost-notes"><div><span className="mono">CINE / COMERCIAL · B2B</span><h3>LinkedIn → proyectos</h3><p>Portafolio y contacto con productoras, agencias y marcas. El reporte identifica LinkedIn como el canal que capta proyectos más profesionales; Instagram ofrece menor utilidad para estas líneas.</p></div><div><span className="mono">COWORKING / RESIDENCIAS</span><h3>Redes → comunidad</h3><p>Facebook e Instagram conectan con artistas, estudiantes y freelancers que buscan infraestructura y acompañamiento.</p></div><p className="data-note commercial-note">Orientación comercial del PDF de respuestas, pregunta 10. No se cuantifica la utilidad operativa por canal: la comparación económica entre estrategias sigue pendiente. CAC, LTV y su relación continúan sin valores.</p></div>;
+}
+
+export function CostStructure(){
+ const revenue=report.annual[0].year1+report.annual[0].year2;
+ const rows=[report.annual[1],report.annual[3],report.annual[4],report.annual[5]].map((r,i)=>({name:['Producción','Administración','Venta y cobro','Utilidad operativa'][i],value:r.year1+r.year2,color:pieColor(i)}));
+ return <div className="cost-structure"><h3>De cada $100 de ingresos</h3><p className="data-note">Distribución consolidada de los 24 meses. La utilidad operativa es el remanente antes de depreciación, financiamiento e impuestos.</p><div className="cost-strip" aria-hidden="true">{rows.map(r=><span key={r.name} style={{width:`${r.value/revenue*100}%`,background:r.color}}/>)}</div><ul className="cost-cards">{rows.map(r=><li key={r.name}><span><i style={{background:r.color}}/>{r.name}</span><strong>{pct(r.value/revenue*100)}</strong><small>{formatMXN(r.value)} · 24 meses</small></li>)}</ul><p className="data-note">Resumen, pp. 6 y 8. Costo de ventas reúne costos directos, mano de obra e indirectos; el reporte actualizado no desglosa sus importes por separado.</p></div>;
+}
+
+export function RubricGuide(){
+ const criteria=[['Productos y precios','Cuatro tarjetas con servicios y precios; inversión y recursos de cada servicio.','#modelo'],['Cliente objetivo','Perfil y necesidad satisfecha visibles en cada tarjeta.','#modelo'],['Costos y gastos','Cadena de producción, distribución proporcional de ingresos, egresos anuales y conceptos fijos y variables.','#produccion'],['Estructura comercial','Canales por público, ingresos esperados del año 1 y año 2 y filtros por negocio.','#ingresos'],['Resultados financieros','Márgenes por línea, utilidad consolidada, sensibilidad y Curva J nativa. Los periodos de equilibrio y recuperación requieren validar la tabla mensual.','#rentabilidad']];
+ return <details className="report-details rubric-guide"><summary>Guía de evaluación · rúbrica final</summary><ol>{criteria.map(([name,text,href])=><li key={name}><a href={href}>{name} ↗</a><p>{text}</p></li>)}</ol><h3>Plataforma EDC · 18 preguntas / 9 temas</h3><p>Inversión (1–2), ventas (3–4), ingresos y egresos (5–6), ingresos y márgenes (7–8), eficiencia y estrategias (9–10), conceptos (11–12), Curva J (13–14), sensibilidad (15–16) y conclusiones (17–18).</p><p><strong>Pendiente de validar:</strong> tabla mensual de Curva J y puntos de equilibrio; utilidad operativa por estrategia; desglose actualizado de costos directos, mano de obra e indirectos. La explicación conceptual está incluida, pero no sustituye esos datos.</p><p className="data-note">La página cubre los temas de la rúbrica; esta guía no asigna ni garantiza una calificación. La evaluación también incluye entregables y actividades fuera de esta infografía.</p></details>;
 }
 
 export function ConclusionsReport(){

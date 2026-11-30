@@ -1,0 +1,137 @@
+{
+  "source": "Resumen_resultados 3549-4.pdf, p. 10",
+  "method": "Lectura visual de la gráfica rasterizada: eje cero y=411 px, escala 66.4 px por millón MXN. Muestreo por periodo, redondeado a $50,000. No sustituye la tabla mensual del modelo.",
+  "approximate": true,
+  "rows": [
+    {
+      "period": "0",
+      "without": 0,
+      "with": 2400000
+    },
+    {
+      "period": "IP",
+      "without": -1850000,
+      "with": 650000
+    },
+    {
+      "period": "1",
+      "without": -2250000,
+      "with": 250000
+    },
+    {
+      "period": "2",
+      "without": -2100000,
+      "with": 400000
+    },
+    {
+      "period": "3",
+      "without": -2400000,
+      "with": 50000
+    },
+    {
+      "period": "4",
+      "without": -2150000,
+      "with": 350000
+    },
+    {
+      "period": "5",
+      "without": -1650000,
+      "with": 800000
+    },
+    {
+      "period": "6",
+      "without": -1300000,
+      "with": 1200000
+    },
+    {
+      "period": "7",
+      "without": -1700000,
+      "with": 750000
+    },
+    {
+      "period": "8",
+      "without": -1300000,
+      "with": 1150000
+    },
+    {
+      "period": "9",
+      "without": -1000000,
+      "with": 1500000
+    },
+    {
+      "period": "10",
+      "without": -700000,
+      "with": 1800000
+    },
+    {
+      "period": "11",
+      "without": -200000,
+      "with": 2300000
+    },
+    {
+      "period": "12",
+      "without": -700000,
+      "with": 1800000
+    },
+    {
+      "period": "13",
+      "without": -1150000,
+      "with": 1300000
+    },
+    {
+      "period": "14",
+      "without": -750000,
+      "with": 1700000
+    },
+    {
+      "period": "15",
+      "without": -1000000,
+      "with": 1500000
+    },
+    {
+      "period": "16",
+      "without": -600000,
+      "with": 1900000
+    },
+    {
+      "period": "17",
+      "without": -100000,
+      "with": 2400000
+    },
+    {
+      "period": "18",
+      "without": 350000,
+      "with": 2700000
+    },
+    {
+      "period": "19",
+      "without": -50000,
+      "with": 2400000
+    },
+    {
+      "period": "20",
+      "without": 350000,
+      "with": 2750000
+    },
+    {
+      "period": "21",
+      "without": 700000,
+      "with": 3100000
+    },
+    {
+      "period": "22",
+      "without": 1400000,
+      "with": 3800000
+    },
+    {
+      "period": "23",
+      "without": 2500000,
+      "with": 4900000
+    },
+    {
+      "period": "24",
+      "without": 2050000,
+      "with": 4450000
+    }
+  ]
+}
