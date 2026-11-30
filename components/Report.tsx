@@ -11,7 +11,7 @@ import CashflowChart from './CashflowChart';
 import cashflow from '@/data/cashflow.json';
 import DataTable from './DataTable';
 import SectionSummary from './SectionSummary';
-import {ServiceCosts,LaborData,AdminData,IndirectData,SourceOverview,AssetData} from './SectionData';
+import {ServiceCosts,LaborData,AdminData,IndirectData,SourceOverview,AssetData,SectionFilter} from './SectionData';
 import {FilterScope,useBusinessFilter} from './BusinessFilter';
 
 const compact=(n:number)=>Math.abs(n)>=1e6?`${(n/1e6).toLocaleString('es-MX',{maximumFractionDigits:1})} M`:Math.abs(n)>=1000?`${Math.round(n/1000)} mil`:`${n}`;
@@ -43,7 +43,7 @@ export function RevenueResults(){
   <FilterScope/>
   <div className="metrics">{[0,1].map(y=><div key={y}><span>Ventas esperadas · Año {y+1}</span><strong>{formatMXN(data.reduce((sum,r)=>sum+r.revenue[y],0))}</strong></div>)}</div>
   <div className="report-chart-head"><p className="report-number">{formatMXN(sum)}<small>{year==='total'?'Ingresos proyectados · 24 meses':`Ingresos proyectados · Año ${year+1}`}</small></p><div className="tabs" aria-label="Periodo de ingresos">{(['total',0,1] as const).map(v=><button type="button" key={v} className={year===v?'active':''} aria-pressed={year===v} onClick={()=>setYear(v)}>{v==='total'?'24 meses':`Año ${v+1}`}</button>)}</div></div>
-  <div className="report-chart" aria-label="Gráfica 1: ingresos por línea de negocio">
+  <div className="report-chart" aria-label="Ingresos por línea de negocio">
    <ResponsiveContainer width="100%" height="100%"><BarChart data={data} layout="vertical" margin={{top:15,right:15,bottom:15,left:0}}>
     <CartesianGrid stroke="#ffffff18" horizontal={false}/><XAxis type="number" tickFormatter={compact} stroke="#aaa" fontSize={11}/><YAxis type="category" dataKey="short" width={130} stroke="#ccc" fontSize={12} tickLine={false}/>
     <Tooltip cursor={{fill:'#ffffff08'}} contentStyle={tooltipStyle} itemStyle={{color:'#fff'}} labelStyle={{color:'#fff'}} formatter={v=>typeof v==='number'?formatMXN(v):v}/>
@@ -69,8 +69,8 @@ export function MarginResults(){
  const {selected}=useBusinessFilter();
  const data=report.services.filter((_,i)=>selected===null||i===selected);
  return <div className="operation-data"><SectionSummary>De cada $100 vendidos, el margen bruto muestra lo que queda después de producir. El operativo también descuenta administración y venta; una barra negativa indica pérdida.</SectionSummary>
-  <FilterScope/>
-  <div className="report-chart" aria-label="Gráfica 2: margen bruto y operativo por línea">
+  <SectionFilter/>
+  <div className="report-chart" aria-label="Márgenes brutos y operativos por línea de negocio">
    <ResponsiveContainer width="100%" height="100%"><BarChart data={data} layout="vertical" margin={{top:10,right:16,left:0,bottom:10}}>
     <CartesianGrid stroke="#ffffff18" horizontal={false}/><XAxis type="number" tickFormatter={v=>`${v}%`} stroke="#aaa" fontSize={11}/><YAxis type="category" dataKey="short" width={130} stroke="#ccc" tickLine={false} fontSize={12}/><ReferenceLine x={0} stroke="#eee"/>
     <Tooltip cursor={{fill:'#ffffff08'}} contentStyle={tooltipStyle} itemStyle={{color:'#fff'}} labelStyle={{color:'#fff'}} formatter={v=>typeof v==='number'?pct(v):v}/><Legend wrapperStyle={{fontSize:12}}/>
@@ -109,7 +109,7 @@ export function CommercialReport(){
 export function CostStructure(){
  const revenue=report.annual[0].year1+report.annual[0].year2;
  const rows=[report.annual[1],report.annual[3],report.annual[4],report.annual[5]].map((r,i)=>({name:['Producción','Administración','Venta y cobro','Utilidad operativa'][i],value:r.year1+r.year2,color:pieColor(i)}));
- return <div className="cost-structure"><h3>De cada $100 de ingresos</h3><SectionSummary>Así se reparte el dinero que entra durante los 24 meses: producción, administración, venta y ganancia operativa. Esta última es lo que queda antes de depreciación e impuestos.</SectionSummary><div className="cost-strip" aria-hidden="true">{rows.map(r=><span key={r.name} style={{width:`${r.value/revenue*100}%`,background:r.color}}/>)}</div><ul className="cost-cards">{rows.map(r=><li key={r.name}><span><i style={{background:r.color}}/>{r.name}</span><strong>{pct(r.value/revenue*100)}</strong><small>{formatMXN(r.value)} · 24 meses</small></li>)}</ul></div>;
+ return <div className="cost-structure"><h3>De cada $100 de ingresos</h3><SectionSummary>Así se reparte el dinero que entra durante los 24 meses: producción, administración, venta y ganancia operativa. Reúne las cuatro líneas de negocio; la ganancia operativa es lo que queda antes de depreciación e impuestos.</SectionSummary><div className="cost-strip" role="img" aria-label={rows.map(r=>`${r.name}: ${pct(r.value/revenue*100)}`).join(', ')}>{rows.map(r=><span key={r.name} title={`${r.name}: ${pct(r.value/revenue*100)} · ${formatMXN(r.value)}`} style={{width:`${r.value/revenue*100}%`,background:r.color}}/>)}</div><ul className="cost-cards">{rows.map(r=><li key={r.name}><span><i style={{background:r.color}}/>{r.name}</span><strong>{pct(r.value/revenue*100)}</strong><small>{formatMXN(r.value)} · 24 meses</small></li>)}</ul></div>;
 }
 
 export function ConclusionsReport(){
@@ -132,6 +132,6 @@ export function QuestionsReport(){
  </div>;
 }
 
-export function ReportSection({id,n,title,children,link}:{id:string;n:string;title:string;children:React.ReactNode;link?:string}){
- return <section id={id} className="section report-section" data-reveal><div className="eyebrow"><span>/{n}</span>WE AND MOTION<span>↘</span></div><div className="section-heading"><h2>{title}<span>↗</span></h2>{link&&<Link data-route href={link} className="pill">Ver capítulo ↗</Link>}</div>{children}</section>;
+export function ReportSection({id,n,title,children,link,featured=false}:{id:string;n:string;title:string;children:React.ReactNode;link?:string;featured?:boolean}){
+ return <section id={id} className={'section report-section'+(featured?' featured-chart':'')} data-reveal><div className="eyebrow"><span>{featured?`GRÁFICA ${n}`:`/${n}`}</span>{featured?'ANÁLISIS FINANCIERO':'WE AND MOTION'}<span>↘</span></div><div className="section-heading"><h2>{title}<span>↗</span></h2>{link&&<Link data-route href={link} className="pill">Ver capítulo ↗</Link>}</div>{children}</section>;
 }
